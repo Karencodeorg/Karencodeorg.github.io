@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <title>Karen Code | کارن کد — Engineering Hub</title>
+  <meta name="description" content="Karen Code (کارن کد) — B2B Digital Transformation, Intelligent Automation, Cloud SaaS, and Enterprise AI Engineering." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="https://karen-code.ir" class="brand" target="_blank" rel="noopener">
+        <span class="brand-dot"></span>
+        <span>Karen Code</span>
+        <span class="brand-fa">کارن کد</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#capabilities" data-en="Capabilities" data-fa="راهکارها">Capabilities</a>
+        <a href="#products" data-en="Products" data-fa="محصولات">Products</a>
+        <a href="#standards" data-en="Standards" data-fa="استانداردها">Standards</a>
+        <a href="#contact" data-en="Contact" data-fa="تماس">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="langToggle" class="btn lang-btn" type="button">FA / EN</button>
+        <a href="https://github.com/Karencodeorg" class="btn" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://karen-code.ir" class="btn btn-primary" target="_blank" rel="noopener" data-en="karen-code.ir" data-fa="وب‌سایت اصلی">karen-code.ir</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero" style="border-top: none;">
+      <div>
+        <div class="status-pill" data-en="CLUSTER: TEHRAN-01 // ACCEPTING B2B PROJECTS" data-fa="وضعیت زیرساخت: آنلاین // پذیرش پروژه‌های سازمانی">
+          CLUSTER: TEHRAN-01 // ACCEPTING B2B PROJECTS
+        </div>
+        <h1>
+          <span data-en="We Build Software That " data-fa="کسب‌وکار شما را با ">We Build Software That </span>
+          <span class="gradient-text" data-en="Automates Your Business." data-fa="هوش مصنوعی متحول می‌کنیم.">Automates Your Business.</span>
+        </h1>
+        <p data-en="At Karen Code, we eliminate organizational bottlenecks with intelligent automation, cloud SaaS products, and enterprise AI engineering — architected for uptime, data integrity, and scale."
+           data-fa="در کارن کد گلوگاه‌های سازمان شما را با اتوماسیون هوشمند، محصولات ابری (SaaS) و مهندسی پرامپت برطرف می‌کنیم. تمام پروژه‌ها بر پایه معماری مدرن و مقیاس‌پذیر طراحی می‌شوند.">
+          At Karen Code, we eliminate organizational bottlenecks with intelligent automation, cloud SaaS products, and enterprise AI engineering — architected for uptime, data integrity, and scale.
+        </p>
+        <div class="hero-cta">
+          <a href="https://karen-code.ir/en/contact/" class="btn btn-primary" target="_blank" rel="noopener" data-en="Book Free Architecture Session" data-fa="رزرو جلسه مشاوره فنی">Book Free Architecture Session</a>
+          <a href="https://karen-code.ir/en/products/" class="btn" target="_blank" rel="noopener" data-en="Explore Enterprise Products" data-fa="مشاهده محصولات سازمانی">Explore Enterprise Products</a>
+        </div>
+      </div>
+
+      <div class="terminal">
+        <div class="terminal-head">
+          <div class="dots"><span></span><span></span><span></span></div>
+          <span>~/karen-code/automation.py</span>
+        </div>
+        <pre><code><span class="cm"># karen_code/automation.py</span>
+<span class="kw">import</span> asyncio
+<span class="kw">from</span> karencode <span class="kw">import</span> Pipeline, Agent
+
+<span class="kw">class</span> <span class="fn">WorkflowEngine</span>:
+    <span class="kw">def</span> <span class="fn">__init__</span>(self):
+        self.pipeline = <span class="fn">Pipeline</span>()
+        self.agent    = <span class="fn">Agent</span>(model=<span class="str">"gpt-4o"</span>)
+
+    <span class="kw">async def</span> <span class="fn">run</span>(self, task: str):
+        result = <span class="kw">await</span> self.agent.execute(
+            prompt=task,
+            tools=[<span class="str">"search"</span>, <span class="str">"invoice"</span>],
+            temperature=0.2
+        )
+        <span class="kw">return</span> self.pipeline.process(result)
+
+<span class="cm">$ karencode availability --direct</span>
+<span class="fn">[OK]</span> Response SLA: &lt; 4 Hours | NDA Guaranteed</code></pre>
+      </div>
+    </section>
+
+    <!-- Capabilities -->
+    <section id="capabilities">
+      <div class="section-label" data-en="04 CORE CAPABILITIES" data-fa="توانمندی‌های هسته">04 CORE CAPABILITIES</div>
+      <h2 class="section-title" data-en="Engineering Solutions. Built for Real Scale." data-fa="راه‌حل‌های نرم‌افزاری برای کسب‌وکارهای جدی">Engineering Solutions. Built for Real Scale.</h2>
+      <p class="section-sub" data-en="We avoid fragile abstractions and low-quality shortcuts. Every solution is architected on battle-tested frameworks."
+         data-fa="در کارن کد از راه‌حل‌های موقت و کدهای بی‌کیفیت فاصله می‌گیریم تا سیستم‌ها در بلندمدت پایدار، امن و پرسرعت باشند.">
+        We avoid fragile abstractions and low-quality shortcuts. Every solution is architected on battle-tested frameworks.
+      </p>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-num">01 // AUTOMATION</div>
+          <h3 data-en="Manual Process Automation" data-fa="اتوماسیون فرآیندهای دستی">Manual Process Automation</h3>
+          <p data-en="Eliminate human error and operational lag through event-driven automation. Convert repetitive Excel workflows into autonomous pipelines."
+             data-fa="حذف خطای انسانی و صرفه‌جویی در زمان با تبدیل فرآیندهای تکراری اکسل و ورود دستی داده به پایپ‌لاین‌های خودکار.">
+            Eliminate human error and operational lag through event-driven automation. Convert repetitive Excel workflows into autonomous pipelines.
+          </p>
+          <div class="tags">
+            <span class="tag">Async Pipelines</span>
+            <span class="tag">Daemon Bots</span>
+            <span class="tag">Workflow Engines</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-num">02 // INTEGRATION</div>
+          <h3 data-en="System & ERP Integration" data-fa="یکپارچه‌سازی سیستم‌ها و ERP">System &amp; ERP Integration</h3>
+          <p data-en="Bridging e-commerce stores, legacy accounting, warehouse databases, and CRM to dismantle isolated data silos once and for all."
+             data-fa="اتصال فروشگاه‌های آنلاین، نرم‌افزارهای حسابداری، انبار و CRM به یک اکوسیستم یکپارچه.">
+            Bridging e-commerce stores, legacy accounting, warehouse databases, and CRM to dismantle isolated data silos once and for all.
+          </p>
+          <div class="tags">
+            <span class="tag">REST API</span>
+            <span class="tag">ETL</span>
+            <span class="tag">Webhooks</span>
+            <span class="tag">CRM / ERP</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-num">03 // ANALYTICS</div>
+          <h3 data-en="Executive Dashboards" data-fa="داشبوردهای تحلیلی و مدیریتی">Executive Dashboards</h3>
+          <p data-en="Real-time operational visibility powered by reliable aggregated metrics instead of intuition and outdated spreadsheets."
+             data-fa="تصمیم‌گیری بر پایه داده‌های واقعی و شاخص‌های کلیدی عملکرد (KPI) در لحظه به جای فایل‌های اکسل قدیمی.">
+            Real-time operational visibility powered by reliable aggregated metrics instead of intuition and outdated spreadsheets.
+          </p>
+          <div class="tags">
+            <span class="tag">BI</span>
+            <span class="tag">Live KPIs</span>
+            <span class="tag">Auto-Reporting</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-num">04 // ENTERPRISE AI</div>
+          <h3 data-en="AI Pipelines & Prompt Engineering" data-fa="پایپ‌لاین‌های AI و مهندسی پرامپت">AI Pipelines &amp; Prompt Engineering</h3>
+          <p data-en="Transform generative AI into production pipelines: automated document understanding, internal knowledge retrieval (RAG), and task agents."
+             data-fa="تبدیل هوش مصنوعی مولد به سیستم‌های عملیاتی: تحلیل خودکار اسناد، جست‌وجوی دانش سازمانی (RAG) و ایجنت‌های اختصاصی.">
+            Transform generative AI into production pipelines: automated document understanding, internal knowledge retrieval (RAG), and task agents.
+          </p>
+          <div class="tags">
+            <span class="tag">LLM</span>
+            <span class="tag">RAG</span>
+            <span class="tag">Document OCR</span>
+            <span class="tag">Task Agents</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products">
+      <div class="section-label" data-en="ENTERPRISE PRODUCTS" data-fa="محصولات سازمانی">ENTERPRISE PRODUCTS</div>
+      <h2 class="section-title" data-en="Production-Ready Cloud SaaS" data-fa="محصولات ابری آماده بهره‌برداری">Production-Ready Cloud SaaS</h2>
+      <p class="section-sub" data-en="Purpose-built B2B platforms engineered for Iranian enterprises."
+         data-fa="نرم‌افزارهای ابری مقیاس‌پذیر طراحی‌شده برای نیازهای واقعی کسب‌وکارهای B2B.">
+        Purpose-built B2B platforms engineered for Iranian enterprises.
+      </p>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-num">PRODUCT 01 // INVOICE ENGINE</div>
+          <h3>Karen Faktor</h3>
+          <p data-en="Iran's official B2B invoice management platform with automated accounting handoff, standard official PDF generation, and role-segregated portals for sales, accounting, and customers."
+             data-fa="سامانه مدیریت فاکتور رسمی ایران با خروجی PDF استاندارد و پنل‌های مجزا برای مدیر فروش، حسابدار و مشتری همراه با پیگیری خودکار تا تسویه.">
+            Iran's official B2B invoice management platform with automated accounting handoff, standard official PDF generation, and role-segregated portals for sales, accounting, and customers.
+          </p>
+          <div class="tags">
+            <span class="tag">Official PDF Export</span>
+            <span class="tag">Role-Based Portals</span>
+            <span class="tag">Customer Portal</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-num">PRODUCT 02 // PRICE GOVERNANCE</div>
+          <h3>Karen Pricing</h3>
+          <p data-en="Centralized product pricing governance featuring dynamic tiered matrices, print-ready PDF & Excel catalogues with corporate letterhead, granular sales access control, and full audit trails."
+             data-fa="سامانه متمرکز مدیریت قیمت با رده‌های هوشمند، خروجی آماده چاپ با سربرگ رسمی، تفکیک دسترسی کارشناسان فروش و ثبت تاریخچه کامل تغییرات.">
+            Centralized product pricing governance featuring dynamic tiered matrices, print-ready PDF &amp; Excel catalogues with corporate letterhead, granular sales access control, and full audit trails.
+          </p>
+          <div class="tags">
+            <span class="tag">Tiered Matrix</span>
+            <span class="tag">PDF / Excel Export</span>
+            <span class="tag">Audit Trail</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack & Standards -->
+    <section id="standards">
+      <div class="section-label" data-en="ARCHITECTURE & STANDARDS" data-fa="تکنولوژی و استانداردها">ARCHITECTURE &amp; STANDARDS</div>
+      <h2 class="section-title" data-en="Stable Architecture, Pioneering Stack" data-fa="معماری پایدار، استک پیشرو">Stable Architecture, Pioneering Stack</h2>
+      <div class="stack-bar" style="margin: 20px 0 32px;">
+        <span class="stack-item">Python</span>
+        <span class="stack-item">Django</span>
+        <span class="stack-item">PostgreSQL</span>
+        <span class="stack-item">React</span>
+        <span class="stack-item">Docker</span>
+        <span class="stack-item">Redis</span>
+        <span class="stack-item">LLM / RAG</span>
+        <span class="stack-item">CI/CD</span>
+      </div>
+
+      <div class="grid-4">
+        <div class="card">
+          <div class="card-num">PILLAR 01</div>
+          <h3 data-en="Direct Architect Access" data-fa="دسترسی مستقیم به معمار سیستم">Direct Architect Access</h3>
+          <p data-en="Talk directly to senior engineers who build and maintain production systems."
+             data-fa="ارتباط مستقیم با مهندسان ارشد بدون واسطه و تیم‌های فروش.">
+            Talk directly to senior engineers who build and maintain production systems.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-num">PILLAR 02</div>
+          <h3 data-en="Full IP Ownership" data-fa="مالکیت کامل سورس‌کد">Full IP Ownership</h3>
+          <p data-en="All source code, Docker configs, and schemas belong to you with zero vendor lock-in."
+             data-fa="تمامی کدها، تنظیمات داکر و ساختار دیتابیس متعلق به سازمان شماست.">
+            All source code, Docker configs, and schemas belong to you with zero vendor lock-in.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-num">PILLAR 03</div>
+          <h3 data-en="Rapid Sprints" data-fa="نمونه‌سازی سریع">Rapid Sprints</h3>
+          <p data-en="Functional prototypes deployed in weeks to validate business value early."
+             data-fa="ارائه نسخه اولیه قابل تست در چند هفته برای اعتبارسنجی سریع.">
+            Functional prototypes deployed in weeks to validate business value early.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-num">PILLAR 04</div>
+          <h3 data-en="Production Security" data-fa="امنیت و CI/CD استاندارد">Production Security</h3>
+          <p data-en="Automated testing, encrypted storage, and robust telemetry from day one."
+             data-fa="تست‌های خودکار، ذخیره‌سازی امن و مانیتورینگ کامل از روز اول.">
+            Automated testing, encrypted storage, and robust telemetry from day one.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact">
+      <div class="cta-box">
+        <div>
+          <h2 data-en="Ready to Solve Your Bottlenecks?" data-fa="آماده‌اید گلوگاه‌های سازمانتان را حل کنید؟">Ready to Solve Your Bottlenecks?</h2>
+          <p data-en="Sat – Wed, 09:00 – 18:00 (IRST / UTC+3:30) · Response SLA < 4 Hours"
+             data-fa="شنبه تا چهارشنبه، ۹ تا ۱۸ · پاسخگویی فنی زیر ۴ ساعت">
+            Sat – Wed, 09:00 – 18:00 (IRST / UTC+3:30) · Response SLA &lt; 4 Hours
+          </p>
+        </div>
+        <div class="hero-cta">
+          <a href="mailto:about@karen-code.ir" class="btn">about@karen-code.ir</a>
+          <a href="https://karen-code.ir/en/contact/" class="btn btn-primary" target="_blank" rel="noopener" data-en="Book Session" data-fa="رزرو جلسه فنی">Book Session</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 Karen Code (کارن کد) — B2B Digital Transformation</span>
+      <span><a href="https://karen-code.ir" target="_blank" rel="noopener">karen-code.ir</a> · <a href="https://github.com/Karencodeorg" target="_blank" rel="noopener">github.com/Karencodeorg</a></span>
+    </footer>
+  </main>
+
+  <script>
+    const toggle = document.getElementById("langToggle");
+    let current = "en";
+    toggle.addEventListener("click", () => {
+      current = current === "en" ? "fa" : "en";
+      document.body.classList.toggle("rtl", current === "fa");
+      document.documentElement.lang = current;
+      document.querySelectorAll("[data-en][data-fa]").forEach((el) => {
+        el.textContent = el.getAttribute(`data-${current}`);
+      });
+    });
+  </script>
+</body>
+</html>
